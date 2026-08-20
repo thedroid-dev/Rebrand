@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080810"><title>Docs | NyxCore API</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg-orb orb-a"></div><div class="bg-orb orb-b"></div><div class="stars"></div>
+<header class="navbar">
+  <a class="brand" href="index.html"><span class="brand-mark">N</span><span>Nyx<span>Core</span></span></a>
+  <nav><a href="index.html">Inicio</a><a href="docs.html" class="active">Docs</a><a href="index.html#categorias">APIs</a></nav>
+  <div class="nav-actions"><a class="btn btn-ghost" href="login.html">Cuenta</a><a class="icon-btn" href="#">⌘</a></div>
+</header>
+
+<main class="container docs-layout">
+  <aside class="sidebar">
+    <div class="side-title">DOCUMENTACIÓN</div>
+    <button data-filter="all" class="side-link active">Todos los endpoints</button>
+    <button data-filter="Descargas" class="side-link">Descargas</button>
+    <button data-filter="Herramientas" class="side-link">Herramientas</button>
+    <button data-filter="Búsqueda" class="side-link">Búsqueda</button>
+    <button data-filter="Inteligencia" class="side-link">Inteligencia</button>
+    <button data-filter="Anime" class="side-link">Anime</button>
+    <button data-filter="Biblia" class="side-link">Biblia</button>
+    <div class="side-note"><b>Base URL</b><code>https://api.tudominio.com</code></div>
+  </aside>
+
+  <section class="docs-content">
+    <div class="eyebrow"><span>✦</span> CATÁLOGO API</div>
+    <h1>Documentación</h1>
+    <p class="lead">Explora, prueba y copia. Todos los endpoints responden con JSON vía GET.</p>
+
+    <div class="leaderboard">
+      <div class="lb-head"><div><span class="eyebrow">♛ TOP DE USUARIOS</span><h2>La comunidad que mueve la API.</h2><p>Usuarios con más requests durante el periodo actual.</p></div><div class="lb-arrows"><button>‹</button><button>›</button></div></div>
+      <div class="users">
+        <div class="user-row"><b>#1</b><span class="avatar a1">A</span><strong>Developer One</strong><code>1,439 requests</code></div>
+        <div class="user-row"><b>#2</b><span class="avatar a2">N</span><strong>NyxUser</strong><code>460 requests</code></div>
+        <div class="user-row"><b>#3</b><span class="avatar a3">K</span><strong>KawaiiDev</strong><code>318 requests</code></div>
+      </div>
+    </div>
+
+    <div class="endpoint-toolbar"><div><b id="result-count">9</b> endpoints disponibles</div><input id="search" placeholder="Buscar endpoint..."></div>
+    <div id="endpoint-list" class="endpoint-list"></div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
